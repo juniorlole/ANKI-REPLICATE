@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.media.MediaView?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="800.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="views.misc.ExerciseViewController">
+    <children>
+        <AnchorPane prefHeight="800.0" prefWidth="1000.0">
+            <children>
+                <Label fx:id="deckName" layoutX="14.0" layoutY="12.0" text="Deck name">
+                    <font>
+                        <Font name="System Bold" size="24.0" />
+                    </font>
+                </Label>
+                <Button fx:id="stopBtn" layoutX="886.0" layoutY="14.0" onAction="#stop" prefHeight="30.0" prefWidth="100" style="-fx-background-color:#FF0000;" text="Stop" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+            </children>
+        </AnchorPane>
+        <AnchorPane layoutY="54.0" prefHeight="780.0" prefWidth="1000.0">
+            <children>
+                <Label layoutX="229.0" layoutY="14.0" text="Question">
+                    <font>
+                        <Font size="24.0" />
+                    </font>
+                </Label>
+                <Label fx:id="correctAnswer" layoutX="661.0" layoutY="390.0" prefHeight="29.0" prefWidth="173.0" text="Correct Answer">
+                    <font>
+                        <Font size="24.0" />
+                    </font>
+                </Label>
+                <Label fx:id="questionLabel" alignment="TOP_LEFT" contentDisplay="RIGHT" layoutX="74.0" layoutY="65.0" prefHeight="276.0" prefWidth="418.0" style="-fx-background-color:#ededed; -fx-padding: 10;" wrapText="true" />
+                <Label fx:id="progressCount" layoutX="74.0" layoutY="673.0" text="0/0">
+                    <font>
+                        <Font size="24.0" />
+                    </font>
+                </Label>
+                <Label fx:id="replyStat" alignment="CENTER" layoutX="171.0" layoutY="695.0" prefHeight="38.0" prefWidth="149.0" text="Correct!" textAlignment="CENTER" textFill="#51bf67">
+                    <font>
+                        <Font name="System Bold" size="26.0" />
+                    </font>
+                </Label>
+                <Button fx:id="replyNextBtn" layoutX="785.0" layoutY="700.0" onAction="#reply" prefHeight="30.0" prefWidth="100" style="-fx-background-color:#0078f0;" text="Reply" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <ProgressBar fx:id="progressBar" layoutX="78.0" layoutY="743.0" prefHeight="18.0" prefWidth="852.0" progress="0.0" />
+                <VBox fx:id="answerBox1" alignment="CENTER" layoutX="538.0" layoutY="445.0" prefHeight="236.0" prefWidth="418.0" style="-fx-background-color:#ededed; -fx-padding: 10;" />
+                <Button layoutX="375.0" layoutY="700.0" onAction="#wrong" prefHeight="30.0" prefWidth="71.0" style="-fx-background-color:#0078f0;" text="Wrong" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button layoutX="450.0" layoutY="700.0" onAction="#intermediate" prefHeight="30.0" prefWidth="83.0" style="-fx-background-color:#0078f0;" text="Intermediate" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button layoutX="536.0" layoutY="700.0" onAction="#correct" prefHeight="30.0" prefWidth="63.0" style="-fx-background-color:#0078f0;" text="Correct" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <ProgressIndicator fx:id="knowledge" layoutX="915.0" layoutY="695.0" progress="0.0" />
+                <Button fx:id="caseA" layoutX="528.0" layoutY="56.0" mnemonicParsing="false" onAction="#enlighten" prefHeight="66.0" prefWidth="63.0" text="A" />
+                <Button fx:id="caseB" layoutX="528.0" layoutY="130.0" mnemonicParsing="false" onAction="#enlighten" prefHeight="66.0" prefWidth="63.0" text="B" />
+                <Button fx:id="caseC" layoutX="528.0" layoutY="206.0" mnemonicParsing="false" onAction="#enlighten" prefHeight="60.0" prefWidth="63.0" text="C" />
+                <Button fx:id="caseD" layoutX="528.0" layoutY="279.0" mnemonicParsing="false" onAction="#enlighten" prefHeight="60.0" prefWidth="63.0" text="D" />
+            <ImageView fx:id="imageView" fitHeight="296.0" fitWidth="418.0" layoutX="78.0" layoutY="341.0" pickOnBounds="true" preserveRatio="true" />
+            <MediaView fx:id="mediaView" fitHeight="296.0" fitWidth="418.0" layoutX="74.0" layoutY="339.0" />
+            <Button layoutX="228.0" layoutY="637.0" mnemonicParsing="false" onAction="#handleExpandMedia" text="Expand Media" />
+            <Label fx:id="X" layoutX="32.0" layoutY="608.0" prefHeight="60.0" prefWidth="195.0">
+               <font>
+                  <Font size="24.0" />
+               </font></Label>
+            </children>
+        </AnchorPane>
+        <Label fx:id="optionA" layoutX="593.0" layoutY="110.0" prefHeight="66.0" prefWidth="351.0" style="-fx-background-color:#ededed;" />
+        <Label layoutX="688.0" layoutY="75.0" prefHeight="35.0" prefWidth="96.0" text="Options">
+            <font>
+                <Font size="24.0" />
+            </font>
+        </Label>
+        <Label fx:id="optionB" layoutX="594.0" layoutY="182.0" prefHeight="66.0" prefWidth="351.0" style="-fx-background-color: #ededed;" />
+        <Label fx:id="optionC" layoutX="595.0" layoutY="255.0" prefHeight="66.0" prefWidth="351.0" style="-fx-background-color:#ededed;" />
+        <Label fx:id="optionD" layoutX="595.0" layoutY="328.0" prefHeight="66.0" prefWidth="351.0" style="-fx-background-color:#ededed;" />
+    </children>
+</AnchorPane>

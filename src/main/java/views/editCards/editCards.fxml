@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="716.0"
+            prefWidth="767.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="views.editCards.EditCardsViewController">
+    <TableView fx:id="table" layoutX="16.0" layoutY="42.0" prefHeight="526.0" prefWidth="720.0">
+        <columns>
+            <TableColumn fx:id="idColumn" minWidth="0.0" prefWidth="118.66668951511383" text="Id"/>
+            <TableColumn fx:id="questionColumn" prefWidth="331.3333206176758" text="Question"/>
+            <TableColumn fx:id="responseColumn" prefWidth="300.3333206176758" text="Response"/>
+        </columns>
+    </TableView>
+    <Button layoutX="16.0" layoutY="582.0" mnemonicParsing="false" onAction="#handleEditClick" prefHeight="34.0"
+            prefWidth="143.0" text="Edit Card"/>
+    <Button layoutX="172.0" layoutY="582.0" mnemonicParsing="false" onAction="#handleDeleteClick" prefHeight="34.0"
+            prefWidth="143.0" text="Delete Card"/>
+    <Button layoutX="16.0" layoutY="667.0" mnemonicParsing="false" onAction="#handleBackClick" prefHeight="34.0"
+            prefWidth="143.0" text="Back"/>
+    <Button layoutX="593.0" layoutY="582.0" mnemonicParsing="false" onAction="#handleAddCardClick" prefHeight="34.0"
+            prefWidth="143.0" text="Add new Card"/>
+    <Label fx:id="deckName" layoutX="16.0" layoutY="9.0" text="DeckName"/>
+</AnchorPane>

@@ -1,0 +1,33 @@
+<deck name="Geography Quiz">
+    <categories>
+        <category>Geography</category>
+        <category>Countries</category>
+        <category>Capitals</category>
+    </categories>
+    <cards>
+        <card points="10">
+            <question type="multiple-choice">
+                <text>What is the capital of France?</text>
+                <choices>
+                    <choice iscorrect="False">London</choice>
+                    <choice iscorrect="False">New York</choice>
+                    <choice iscorrect="True">Paris</choice>
+                    <choice iscorrect="False">Tokyo</choice>
+                </choices>
+            </question>
+        </card>
+        <card points="15">
+            <question type="text">
+                <text>What is the highest mountain in the world?</text>
+                <answer>Mount Everest</answer>
+            </question>
+        </card>
+        <card points="20">
+            <question type="media">
+                <name extension="jpg">image</name>
+                <text>What is the capital of Belgium ?</text>
+                <answer>Brussels</answer>
+            </question>
+        </card>
+    </cards>
+</deck>

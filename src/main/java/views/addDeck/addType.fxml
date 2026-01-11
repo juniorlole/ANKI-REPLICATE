@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+<AnchorPane minHeight="-Infinity" minWidth="-Infinity" prefHeight="140.0" prefWidth="325.0"
+            xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="views.addDeck.AddTypeViewController">
+    <children>
+        <ComboBox fx:id="comboList" layoutX="14.0" layoutY="23.0" onAction="#handleSelectType" prefHeight="25.0"
+                  prefWidth="298.0"/>
+        <Button fx:id="addTypeBtn" disable="true" layoutX="14.0" layoutY="107.0" mnemonicParsing="false"
+                onAction="#handleAddTypeToDeck" prefHeight="25.0" prefWidth="88.0" text="Add to deck"/>
+        <Label layoutX="14.0" layoutY="6.0" text="Categories"/>
+        <Label layoutX="14.0" layoutY="53.0" text="New category"/>
+        <TextField fx:id="newCategory" layoutX="14.0" layoutY="70.0" onKeyTyped="#handleNewTypeTextChanged"
+                   prefHeight="25.0" prefWidth="251.0"/>
+        <Button fx:id="newCategoryBtn" disable="true" layoutX="270.0" layoutY="70.0" mnemonicParsing="false"
+                onAction="#handleSaveNewType" text="Save"/>
+    </children>
+</AnchorPane>

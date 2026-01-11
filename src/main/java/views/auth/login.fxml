@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.*?>
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="791.0"
+      prefWidth="1034.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="views.auth.LoginViewController">
+    <Label layoutX="440.0" layoutY="80.0" prefHeight="83.0" prefWidth="174.0" text="Login">
+        <font>
+            <Font name="Apple Braille Outline 6 Dot" size="56.0"/>
+        </font>
+    </Label>
+    <TextField fx:id="usernameTextField" layoutX="437.0" layoutY="196.0" prefHeight="35.0" prefWidth="203.0"
+               promptText="Enter User Name">
+        <font>
+            <Font size="18.0"/>
+        </font>
+    </TextField>
+    <TextField fx:id="passwordTextField" layoutX="441.0" layoutY="256.0" prefHeight="35.0" prefWidth="199.0"
+               promptText="Enter Password">
+        <font>
+            <Font size="18.0"/>
+        </font>
+    </TextField>
+    <ToggleButton layoutX="421.0" layoutY="321.0" mnemonicParsing="false" onAction="#handleLoginClick" prefHeight="41.0"
+                  prefWidth="96.0" text="Login">
+        <font>
+            <Font size="21.0"/>
+        </font>
+    </ToggleButton>
+    <ToggleButton layoutX="528.0" layoutY="320.0" mnemonicParsing="false" onAction="#handleSignupClick"
+                  prefHeight="41.0" prefWidth="103.0" text="Create">
+        <font>
+            <Font size="21.0"/>
+        </font>
+    </ToggleButton>
+    <Label layoutX="317.0" layoutY="201.0" prefHeight="27.0" prefWidth="96.0" text="Username">
+        <font>
+            <Font size="21.0"/>
+        </font>
+    </Label>
+    <Label layoutX="332.0" layoutY="264.0" prefHeight="25.0" prefWidth="85.0" text="Password">
+        <font>
+            <Font size="20.0"/>
+        </font>
+    </Label>
+    <ToggleButton layoutX="435.0" layoutY="379.0" mnemonicParsing="false" onAction="#handleForgotPasswordClick"
+                  prefHeight="41.0" prefWidth="190.0" text="forgot password?">
+        <font>
+            <Font size="21.0"/>
+        </font>
+    </ToggleButton>
+    <AnchorPane layoutX="-22.0" layoutY="-10.0" prefHeight="83.0" prefWidth="1058.0"
+                style="-fx-background-color: blue;"/>
+    <AnchorPane layoutX="-1.0" layoutY="706.0" prefHeight="85.0" prefWidth="1058.0"
+                style="-fx-background-color: blue;"/>
+</Pane>
